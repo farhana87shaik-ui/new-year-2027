@@ -1,0 +1,290 @@
+:root {
+  --night: #090b25;
+  --purple: #6e4bc5;
+  --gold: #f4cf7b;
+  --text: #f8f5ff;
+  --muted: #b8b5d0;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  background: var(--night);
+  color: var(--text);
+  font-family: Arial, sans-serif;
+  line-height: 1.7;
+}
+
+#fireworks {
+  position: fixed;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  pointer-events: none;
+  z-index: 0;
+}
+
+.site-header,
+main,
+footer {
+  position: relative;
+  z-index: 1;
+}
+
+.site-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px 7%;
+  border-bottom: 1px solid #ffffff20;
+}
+
+.brand {
+  color: var(--gold);
+  font-weight: bold;
+  letter-spacing: 3px;
+}
+
+nav {
+  display: flex;
+  gap: 25px;
+}
+
+nav a {
+  color: white;
+  text-decoration: none;
+}
+
+nav a:hover {
+  color: var(--gold);
+}
+
+.nav-cta,
+.primary-button {
+  display: inline-block;
+  padding: 12px 22px;
+  border-radius: 30px;
+  background: var(--gold);
+  color: #17132d;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+.section-shell {
+  width: min(1040px, 90%);
+  margin: auto;
+}
+
+.hero {
+  min-height: 650px;
+  display: flex;
+  align-items: center;
+  position: relative;
+}
+
+h1,
+h2 {
+  font-family: Georgia, serif;
+  line-height: 1.15;
+}
+
+h1 {
+  font-size: clamp(55px, 10vw, 115px);
+}
+
+h1 span,
+h2 em {
+  color: var(--gold);
+}
+
+.hero-copy,
+.intro-copy,
+.speech-card p {
+  color: var(--muted);
+}
+
+.eyebrow {
+  color: var(--gold);
+  letter-spacing: 4px;
+  font-size: 12px;
+}
+
+.intro,
+.speech,
+.wishes {
+  padding-top: 90px;
+  padding-bottom: 90px;
+}
+
+.section-label {
+  color: var(--gold);
+  letter-spacing: 3px;
+  margin-bottom: 40px;
+}
+
+.intro-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 50px;
+  align-items: center;
+}
+
+.gold-rule {
+  height: 1px;
+  background: var(--gold);
+  margin-top: 60px;
+  opacity: .5;
+}
+
+.speech-card {
+  padding: 50px;
+  background: linear-gradient(135deg, #27204f, #111333);
+  border: 1px solid #a98af550;
+  border-radius: 15px;
+}
+
+.quote-mark {
+  color: var(--gold);
+  font-size: 70px;
+}
+
+.signature strong {
+  display: block;
+  color: var(--gold);
+  font-size: 25px;
+}
+
+.quote-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20px;
+}
+
+.quote-card {
+  min-height: 230px;
+  padding: 25px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  background: linear-gradient(145deg, #30245e, #151635);
+  border: 1px solid #a98af540;
+  border-radius: 12px;
+  transition: .3s;
+}
+
+.quote-card:hover {
+  transform: translateY(-8px);
+  border-color: var(--gold);
+}
+
+.quote-card p {
+  font-family: Georgia, serif;
+  font-size: 22px;
+}
+
+.quote-icon {
+  color: var(--gold);
+}
+
+.quote-number {
+  color: var(--gold);
+  font-size: 11px;
+  letter-spacing: 2px;
+}
+
+.closing-frame {
+  text-align: center;
+  padding: 80px 25px;
+  border: 1px solid #f4cf7b70;
+  border-radius: 15px;
+  background: linear-gradient(135deg, #25204d, #10122e);
+}
+
+.closing h2 {
+  font-size: clamp(45px, 8vw, 80px);
+}
+
+.closing-message {
+  max-width: 600px;
+  margin: 30px auto;
+  color: var(--muted);
+}
+
+.closing-new-year {
+  color: var(--gold);
+  font-family: Georgia, serif;
+  font-size: 22px;
+}
+
+.closing-signature {
+  margin: 25px;
+  color: var(--muted);
+}
+
+.closing-signature strong {
+  display: block;
+  color: var(--gold);
+  font-size: 30px;
+}
+
+footer {
+  padding: 25px;
+  text-align: center;
+  color: var(--muted);
+  border-top: 1px solid #ffffff20;
+}
+
+.primary-button:hover {
+  box-shadow: 0 0 25px #f4cf7b80;
+  transform: translateY(-3px);
+}
+
+@media (max-width: 700px) {
+  .site-header {
+    padding: 15px 5%;
+  }
+
+  nav {
+    display: none;
+  }
+
+  .hero {
+    min-height: 550px;
+  }
+
+  .intro-grid {
+    grid-template-columns: 1fr;
+    gap: 20px;
+  }
+
+  .quote-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .speech-card {
+    padding: 25px;
+  }
+
+  .intro,
+  .speech,
+  .wishes {
+    padding-top: 60px;
+    padding-bottom: 60px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    scroll-behavior: auto !important;
+    transition: none !important;
+  }
+}
